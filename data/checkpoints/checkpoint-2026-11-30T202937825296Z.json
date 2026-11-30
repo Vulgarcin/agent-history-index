@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.1",
+  "generated_at": "2026-11-30T20:29:37.825296+00:00",
+  "tree_size": 150,
+  "merkle_root_sha256": "4e9632f68769e5674728d1c372b4be3d5167cc0867436ab7bed6b171d33c5633",
+  "latest_entry_hash": "e9dbaae16004284dfebfe01c369e3e792bd9af82b0144a87f808e4536db4b670",
+  "new_entries": 2,
+  "previous_checkpoint_sha256": "1404279e790506f53888a4446b94ac9bb0bce81661bdc60590ee9a9f8d7c8dd2",
+  "repository_commit": "18495a63fcd479eafa10ca6e80b4b0c7dc720d1f",
+  "workflow_run_id": "46504685416"
+}

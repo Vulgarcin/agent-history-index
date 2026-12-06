@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-05T16:41:35.679271+00:00",
+  "generated_at": "2026-12-06T16:38:52.729813+00:00",
   "latest_snapshot": {
-    "date": "2026-12-05T16:41:11.613074+00:00",
-    "records": 83333,
-    "file": "mcp-registry-2026-12-05.json"
+    "date": "2026-12-06T16:38:34.640313+00:00",
+    "records": 84168,
+    "file": "mcp-registry-2026-12-06.json"
   },
   "latest_changes": {
-    "old_records": 82370,
-    "new_records": 83333,
-    "added": 966,
-    "removed": 3,
-    "version_changes": 1032,
-    "status_changes": 8,
-    "content_changes": 1039
+    "old_records": 83333,
+    "new_records": 84168,
+    "added": 1086,
+    "removed": 251,
+    "version_changes": 1115,
+    "status_changes": 15,
+    "content_changes": 1130
   },
   "global_integrity_anchor": {
-    "tree_size": 158,
-    "merkle_root_sha256": "b1085500d346909bc8a00ecf97fed64d3caa07902671cb4039906d55d148e917",
-    "checkpoint": "checkpoint-2026-12-05T164134383718Z.json",
+    "tree_size": 160,
+    "merkle_root_sha256": "7481f17a24238bdafc306311434fae817f1776506a5a907d0f9173734e0d6771",
+    "checkpoint": "checkpoint-2026-12-06T163851155820Z.json",
     "signed": false
   },
   "principles": {
